@@ -1,0 +1,456 @@
+{
+  "brand": {
+    "name": "Maison Éclat",
+    "tagline": "Location de Réception d’Exception & Scénographie",
+    "subline": "Mobilier Haute Couture · Logistique Gants Blancs · Suivi en Direct"
+  },
+  "nav": {
+    "packages": "Forfaits",
+    "catalog": "Catalogue",
+    "tracking": "Suivi en Direct",
+    "dashboard": "Espace Client",
+    "admin": "CRM Admin",
+    "bookNow": "Réserver",
+    "signIn": "Connexion",
+    "signOut": "Déconnexion",
+    "cart": "Sélection",
+    "darkMode": "Mode Sombre",
+    "lightMode": "Mode Clair"
+  },
+  "hero": {
+    "eyebrow": "Haute Réception · Depuis 2018",
+    "titleLine1": "L’Art de Sublimer Vos",
+    "titleAccent": "Réceptions",
+    "titleLine2": "d’Exception",
+    "subtitle": "Chapiteaux en toile nautique, salons en bouclette sur mesure, lustres en cristal de Bohême et suivi logistique en temps réel — réservez en ligne avec une disponibilité garantie à l’instant.",
+    "ctaPrimary": "Composer Votre Événement",
+    "ctaSecondary": "Découvrir le Suivi Live",
+    "quickSearch": {
+      "title": "Vérifier la Disponibilité de Vos Dates",
+      "startDate": "Début de Réception",
+      "endDate": "Fin de Réception",
+      "eventType": "Type d’Événement",
+      "guests": "Convives",
+      "checkButton": "Vérifier le Stock",
+      "availableBanner": "Inventaire vérifié en temps réel pour vos dates"
+    },
+    "metrics": {
+      "events": "Réceptions Orchestrées",
+      "onTime": "Ponctualité Montage",
+      "pieces": "Pièces d’Atelier",
+      "rating": "Note Conciergerie"
+    }
+  },
+  "eventTypes": {
+    "Luxury Wedding": "Mariage d’Exception",
+    "Corporate Gala": "Gala d’Entreprise",
+    "Garden Soirée": "Soirée aux Jardins",
+    "Brand Launch": "Lancement de Maison",
+    "Private Milestone Dinner": "Dîner Privé de Prestige",
+    "Fashion Cocktail": "Cocktail Mode & Presse",
+    "Estate Reception": "Réception de Domaine"
+  },
+  "venueTypes": {
+    "INDOOR": "Lieu Intérieur",
+    "OUTDOOR_GRASS": "Extérieur Pelouse (Ancrage au Sol)",
+    "OUTDOOR_PAVED": "Extérieur Pavé / Terrasse (Lestage Architectural)"
+  },
+  "deliveryZones": {
+    "METRO_CORE": "Cœur Métropolitain (0–20 km)",
+    "GREATER_METRO": "Grand Métropolitain (20–55 km)",
+    "ESTATE_REGIONAL": "Domaines & Régions (55–120 km)"
+  },
+  "packages": {
+    "eyebrow": "Scénographie Clés en Main",
+    "title": "Forfaits Clés en Main",
+    "subtitle": "Des collections architecturales orchestrées par nos directeurs artistiques, ajustées dynamiquement à votre nombre de convives.",
+    "guestsLabel": "Convives",
+    "itemsIncluded": "{{count}} pièces d’exception incluses",
+    "startingFrom": "Estimation pour {{guests}} convives",
+    "selectPackage": "Choisir ce Forfait",
+    "addedToBooking": "Ajouté au Projet",
+    "available": "Disponible",
+    "limited": "Stock Limité",
+    "viewContents": "Pièces Incluses"
+  },
+  "catalog": {
+    "eyebrow": "Catalogue À la Carte",
+    "title": "La Collection d’Atelier",
+    "subtitle": "Sélectionnez chaque pièce avec stock vérifié selon vos dates, délai de préparation sanitaire inclus et tarification journalière transparente.",
+    "allCategories": "Toutes les Collections",
+    "searchPlaceholder": "Rechercher lustres, canapés velours, chapiteaux...",
+    "perDay": "/ jour",
+    "inStock": "{{count}} disponible(s)",
+    "outOfStock": "Réservé à ces dates",
+    "addToCart": "Ajouter à la Sélection",
+    "added": "Ajouté",
+    "deposit": "Caution",
+    "showingDates": "Disponibilité en direct du {{start}} au {{end}}",
+    "emptyTitle": "Aucune pièce correspondante",
+    "emptySubtitle": "Essayez de réinitialiser votre recherche ou explorez une autre catégorie."
+  },
+  "trackerPreview": {
+    "eyebrow": "Télémétrie Signature",
+    "title": "Suivi Logistique en Temps Réel",
+    "subtitle": "Ne doutez plus jamais de l’arrivée de vos lustres ou de l’équipe chapiteau. Chaque commande génère un lien de suivi en direct synchronisé avec notre centre d’opérations.",
+    "tryDemo": "Ouvrir la Démo Live (ME-2026-1001)",
+    "lookupPlaceholder": "Saisissez votre code (ex. ME-2026-1001)",
+    "lookupButton": "Suivre",
+    "liveSyncBadge": "Synchronisation WebSocket Directe"
+  },
+  "testimonials": {
+    "eyebrow": "Témoignages",
+    "title": "Plébiscité par les Hôtes & Planners",
+    "items": [
+      {
+        "quote": "Voir notre équipe chapiteau passer de Préparation à En Route en temps réel a éliminé tout stress. Les lustres en cristal semblaient tout droit sortis d’un éditorial Vogue.",
+        "author": "Camille Laurent",
+        "role": "Mariage de Domaine · 140 Convives"
+      },
+      {
+        "quote": "Maison Éclat opère avec la rigueur d’une maison de haute horlogerie. Leurs salons en velours noir ont métamorphosé notre toit-terrasse en moins de quatre-vingt-dix minutes.",
+        "author": "Julian Vance",
+        "role": "Directeur Artistique, Atelier Vance"
+      },
+      {
+        "quote": "Enfin une maison de location où les stocks sont réellement fiables en ligne et où nos devis bilingues sont prêts instantanément pour notre conseil d’administration.",
+        "author": "Alexandre Beaumont",
+        "role": "Directeur, Fondation Lumière"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Conciergerie",
+    "title": "Questions Fréquentes",
+    "items": [
+      {
+        "q": "Comment garantissez-vous l’absence de double réservation ?",
+        "a": "Chaque réservation verrouille les quantités dans une transaction PostgreSQL atomique couvrant vos dates de réception ainsi qu’un délai tampon de nettoyage, vaporisation et contrôle qualité."
+      },
+      {
+        "q": "Que comprend le Montage & Démontage Gants Blancs ?",
+        "a": "Nos artisans installateurs assurent la mise en place architecturale, la suspension des lustres, l’ancrage ou le lestage des chapiteaux, le défroissage vapeur des nappes et la reprise complète."
+      },
+      {
+        "q": "Comment la Protection Sérénité réduit-elle ma caution ?",
+        "a": "L’option Protection Sérénité (9 %) couvre les incidents mineurs (taches de vin, casse de verrerie accidentelle) et réduit votre caution remboursable de 55 %."
+      },
+      {
+        "q": "Mon organisateur ou le responsable du lieu peut-il consulter le suivi live ?",
+        "a": "Oui. Chaque réservation dispose d’un lien partageable (ex. /track/ME-2026-1001) affichant les étapes logistiques en direct sans connexion requise, tout en protégeant vos coordonnées privées."
+      }
+    ]
+  },
+  "footer": {
+    "description": "Location de réception d’exception, mobilier haute couture et suivi logistique Gants Blancs pour mariages, galas et soirées privées.",
+    "explore": "Explorer",
+    "concierge": "Conciergerie",
+    "hours": "Lun – Dim · 07h00 – 22h00",
+    "rights": "Tous droits réservés."
+  },
+  "cart": {
+    "title": "Votre Sélection Événementielle",
+    "empty": "Votre sélection est vide",
+    "emptyHint": "Ajoutez un forfait clés en main ou des pièces à la carte pour composer votre devis.",
+    "packagesHeading": "Forfaits Sélectionnés",
+    "itemsHeading": "Pièces À la Carte",
+    "datesLabel": "Dates de Réception",
+    "estimatedSubtotal": "Sous-total Estimé",
+    "proceedToBook": "Finaliser la Réservation",
+    "clearAll": "Vider la Sélection",
+    "guestsTier": "Calibré pour {{count}} convives"
+  },
+  "booking": {
+    "title": "Composer & Réserver Votre Réception",
+    "subtitle": "Sans appel téléphonique. Blocage d’inventaire en direct, devis transparent et code de suivi immédiat.",
+    "steps": {
+      "details": "Événement & Dates",
+      "selection": "Forfaits & Pièces",
+      "logistics": "Logistique & Options",
+      "checkout": "Validation"
+    },
+    "eventDetails": {
+      "heading": "Détails de Réception & Configuration du Lieu",
+      "startDate": "Date de Début",
+      "endDate": "Date de Fin",
+      "eventType": "Nature de l’Événement",
+      "guestCount": "Nombre de Convives",
+      "venueType": "Configuration du Sol & Ancrage",
+      "venueAddress": "Nom du Lieu & Adresse Complète",
+      "venueAddressPlaceholder": "ex. Château Saint-Ambroise, 4020 Rue Saint-Ambroise, Montréal",
+      "savedAddresses": "Utiliser un Lieu Enregistré",
+      "outdoorGrassNote": "Inclut l’ancrage architectural sur pelouse (+120 $ d’équipement).",
+      "outdoorPavedNote": "Inclut les blocs de lestage design pour sols pavés ou toits-terrasses (+260 $)."
+    },
+    "selection": {
+      "heading": "Choisissez Vos Forfaits & Pièces À la Carte",
+      "packagesTab": "Forfaits Clés en Main",
+      "itemsTab": "Catalogue À la Carte",
+      "liveStockReady": "Stock vérifié en direct pour {{days}} jour(s)",
+      "shortageWarning": "Quantité insuffisante détectée pour vos dates :",
+      "shortageDetail": "{{name}} : {{requested}} demandé(s), {{available}} disponible(s)",
+      "emptyError": "Veuillez sélectionner au moins un forfait ou une pièce pour poursuivre."
+    },
+    "logistics": {
+      "heading": "Logistique Gants Blancs & Protection",
+      "deliveryZone": "Zone de Livraison",
+      "deliveryWindow": "Créneau de Livraison Souhaité",
+      "whiteGloveTitle": "Montage & Démontage Gants Blancs",
+      "whiteGloveDesc": "Mise en place complète, suspension des lustres, défroissage vapeur des nappes et reprise après réception.",
+      "damageWaiverTitle": "Protection Sérénité Dommages (9 %)",
+      "damageWaiverDesc": "Couvre les incidents mineurs (taches, casse accidentelle) et réduit votre caution remboursable de 55 %.",
+      "notesLabel": "Notes pour Notre Conciergerie & Accès",
+      "notesPlaceholder": "Dimensions du monte-charge, horaires d’accès, code portail du domaine, fleuriste partenaire..."
+    },
+    "checkout": {
+      "heading": "Coordonnées & Confirmation Immédiate",
+      "fullName": "Nom Complet",
+      "email": "Adresse Courriel",
+      "phone": "Téléphone Mobile (Alertes d’Arrivée Équipe)",
+      "paymentHeading": "Autorisation Bancaire Sécurisée (Démo Stripe)",
+      "cardNumber": "Numéro de Carte",
+      "cardExpiry": "Expiration",
+      "cardCvc": "CVC",
+      "cardNotice": "Paiement de démonstration — aucun débit réel. Blocage immédiat du stock et génération du suivi live.",
+      "confirmButton": "Confirmer & Verrouiller le Stock",
+      "processing": "Verrouillage en cours..."
+    },
+    "summary": {
+      "title": "Devis Détaillé en Direct",
+      "rentalDays": "{{days}} jour(s) de location",
+      "subtotal": "Sous-total Location",
+      "delivery": "Transport & Ancrage",
+      "whiteGlove": "Montage Gants Blancs",
+      "damageWaiver": "Protection Sérénité (9 %)",
+      "tax": "Taxes Estimées (8,5 %)",
+      "deposit": "Caution Remboursable",
+      "total": "Total à Régler",
+      "calculating": "Calcul du stock et des tarifs..."
+    },
+    "confirmation": {
+      "badge": "Inventaire Verrouillé & Confirmé",
+      "title": "Votre Réception Est Réservée",
+      "subtitle": "Votre lien de suivi logistique en temps réel est actif et prêt à être partagé avec votre lieu ou planner.",
+      "trackingCode": "Code de Suivi Live",
+      "openTracker": "Ouvrir le Suivi en Direct",
+      "goToPortal": "Voir dans Mon Espace Client",
+      "copyLink": "Copier le Lien de Suivi",
+      "copied": "Lien Copié"
+    },
+    "actions": {
+      "back": "Étape Précédente",
+      "next": "Continuer"
+    }
+  },
+  "statuses": {
+    "CONFIRMED": {
+      "label": "Confirmée",
+      "short": "Inventaire Bloqué",
+      "desc": "Réservation validée et pièces réservées dans nos ateliers."
+    },
+    "PREPPING": {
+      "label": "Préparation",
+      "short": "Contrôle & Préparation",
+      "desc": "Pièces inspectées, nettoyées, vaporisées et conditionnées."
+    },
+    "DISPATCHED": {
+      "label": "En Route",
+      "short": "Flotte en Acheminement",
+      "desc": "Équipe Gants Blancs chargée et en route vers votre lieu."
+    },
+    "SETUP_COMPLETE": {
+      "label": "Installé",
+      "short": "Montage & Styling Validés",
+      "desc": "Installation architecturale et contrôle qualité achevés."
+    },
+    "EVENT_ACTIVE": {
+      "label": "Réception Active",
+      "short": "Profitez de l’Instant",
+      "desc": "Votre événement est en cours avec conciergerie dédiée."
+    },
+    "PICKUP_SCHEDULED": {
+      "label": "Reprise Planifiée",
+      "short": "Équipe Démontage Assignée",
+      "desc": "Équipe de démontage et de reprise programmée."
+    },
+    "COMPLETED": {
+      "label": "Clôturée",
+      "short": "Restitué & Caution Libérée",
+      "desc": "Inventaire restitué intact et caution libérée."
+    },
+    "CANCELLED": {
+      "label": "Annulée",
+      "short": "Annulée",
+      "desc": "Réservation annulée et pièces remises en disponibilité."
+    }
+  },
+  "tracker": {
+    "title": "Suivi Logistique en Temps Réel",
+    "liveConnected": "Télémétrie Live Active",
+    "reconnecting": "Connexion...",
+    "searchPlaceholder": "Saisissez un code (ex. ME-2026-1001)",
+    "searchButton": "Suivre",
+    "notFoundTitle": "Code de Suivi Introuvable",
+    "notFoundDesc": "Vérifiez votre référence (format : ME-2026-XXXX) ou testez notre réservation de démonstration.",
+    "tryDemoCode": "Charger ME-2026-1001",
+    "crewLead": "Chef d’Équipe Assigné",
+    "deliveryWindow": "Créneau de Livraison",
+    "venue": "Lieu de Réception",
+    "eventDates": "Dates de l’Événement",
+    "checklistTitle": "Manifeste Détaillé",
+    "timelineTitle": "Journal Logistique Live",
+    "shareLink": "Partager le Suivi",
+    "linkCopied": "Lien de suivi copié !",
+    "statusUpdatedToast": "Mise à jour live : étape passée à {{status}}",
+    "progressLabel": "Étape {{current}} sur {{total}}",
+    "whiteGloveActive": "Montage Gants Blancs Inclus"
+  },
+  "auth": {
+    "signInTitle": "Bon Retour",
+    "signInSubtitle": "Accédez à vos réservations, devis bilingues et préférences de conciergerie.",
+    "registerTitle": "Rejoindre Maison Éclat",
+    "registerSubtitle": "Créez votre espace client privé pour orchestrer vos réceptions.",
+    "email": "Adresse Courriel",
+    "password": "Mot de Passe",
+    "fullName": "Nom Complet",
+    "phone": "Numéro de Téléphone",
+    "signInButton": "Se Connecter",
+    "registerButton": "Créer Mon Compte",
+    "switchToRegister": "Nouveau chez Maison Éclat ? Créer un compte",
+    "switchToLogin": "Déjà client ? Se connecter",
+    "demoTitle": "Accès Démo Instantané",
+    "demoAdmin": "Remplir CRM Admin",
+    "demoClient": "Remplir Espace Client",
+    "demoHint": "Cliquez sur un accès rapide pour explorer immédiatement."
+  },
+  "dashboard": {
+    "eyebrow": "Espace Client Privé",
+    "welcome": "Bienvenue, {{name}}",
+    "subtitle": "Consultez vos réceptions à venir, vos suivis en direct, vos devis bilingues et vos lieux favoris.",
+    "tabs": {
+      "bookings": "Mes Réservations",
+      "venues": "Lieux Enregistrés",
+      "preferences": "Profil & Langue"
+    },
+    "newBooking": "Nouvelle Réservation",
+    "noBookings": "Vous n’avez pas encore de réception enregistrée.",
+    "openTracker": "Suivi en Direct",
+    "viewInvoice": "Devis / Facture",
+    "addVenue": "Enregistrer un Lieu",
+    "venueLabel": "Nom du Lieu",
+    "venueAddress": "Adresse Complète",
+    "saveChanges": "Enregistrer les Préférences",
+    "savedSuccess": "Préférences mises à jour avec succès",
+    "preferredLanguage": "Langue de Communication Préférée",
+    "invoice": {
+      "title": "Devis & Facture Officielle de Location",
+      "reference": "Référence",
+      "issuedTo": "Établi pour",
+      "eventSummary": "Détails de la Réception",
+      "itemCol": "Pièce / Désignation",
+      "qtyCol": "Qté",
+      "unitCol": "Tarif",
+      "totalCol": "Total Ligne",
+      "printButton": "Imprimer / PDF",
+      "close": "Fermer"
+    }
+  },
+  "admin": {
+    "eyebrow": "Centre de Commandement",
+    "title": "Maison Éclat CRM & Opérations",
+    "liveFeed": "Flux Temps Réel Connecté",
+    "tabs": {
+      "operations": "Kanban & Logistique",
+      "inventory": "Inventaire & Forfaits",
+      "analytics": "Analyses Financières",
+      "clients": "Répertoire Clients"
+    },
+    "kanban": {
+      "boardView": "Vue Kanban",
+      "tableView": "Vue Tableau",
+      "searchPlaceholder": "Rechercher code, client, lieu...",
+      "dragHint": "Glissez une carte d’une colonne à l’autre pour sauvegarder dans PostgreSQL et diffuser instantanément sur le suivi client.",
+      "crewLabel": "Équipe",
+      "moveStage": "Changer d’étape",
+      "openTracker": "Ouvrir le Suivi Live",
+      "updateModalTitle": "Mettre à Jour la Logistique & Note Live",
+      "assignedCrew": "Chef d’Équipe / Flotte Assignée",
+      "noteEn": "Note Client Live (Anglais)",
+      "noteFr": "Note Client Live (Français)",
+      "saveTransition": "Publier la Mise à Jour"
+    },
+    "inventory": {
+      "itemsTab": "Inventaire Catalogue",
+      "packagesTab": "Forfaits Clés en Main",
+      "addItem": "Ajouter une Pièce",
+      "editItem": "Modifier la Pièce",
+      "addPackage": "Créer un Forfait",
+      "editPackage": "Modifier le Forfait",
+      "sku": "Référence SKU",
+      "category": "Catégorie",
+      "nameEn": "Nom (Anglais)",
+      "nameFr": "Nom (Français)",
+      "descEn": "Description (Anglais)",
+      "descFr": "Description (Français)",
+      "taglineEn": "Accroche (Anglais)",
+      "taglineFr": "Accroche (Français)",
+      "dailyRate": "Tarif Journalier ($)",
+      "deposit": "Caution ($)",
+      "replacement": "Valeur Remplacement ($)",
+      "stock": "Stock Total",
+      "maintenance": "En Maintenance",
+      "imageUrl": "URL de l’Image",
+      "hoverImageUrl": "URL Image Survol (Fondu)",
+      "basePrice": "Tarif de Base Forfait ($)",
+      "recommendedGuests": "Convives Recommandés",
+      "includedItems": "Pièces Incluses",
+      "addLine": "Ajouter une Pièce",
+      "save": "Enregistrer",
+      "archive": "Archiver",
+      "statusActive": "Actif",
+      "statusArchived": "Archivé"
+    },
+    "analytics": {
+      "totalRevenue": "Chiffre d’Affaires Location",
+      "depositHoldings": "Cautions Actives Détenues",
+      "activeEvents": "Événements en Cours",
+      "utilization": "Taux d’Utilisation Moyen",
+      "avgOrder": "Panier Moyen",
+      "totalClients": "Clients VIP Inscrits",
+      "revenueTrend": "Évolution Mensuelle des Revenus & Réservations",
+      "topPackages": "Forfaits Clés en Main les Plus Performants",
+      "categoryUtil": "Utilisation de l’Inventaire par Catégorie",
+      "peakCategories": "Répartition par Type d’Événement",
+      "revenueLabel": "Revenus ($)",
+      "bookingsLabel": "Réservations",
+      "utilizationLabel": "Utilisation (%)"
+    },
+    "crm": {
+      "title": "Répertoire Clients Privés",
+      "bookingsCount": "{{count}} réception(s)",
+      "ltv": "Valeur Vie Client (LTV)",
+      "lastEvent": "Dernier Événement",
+      "notes": "Notes Conciergerie CRM",
+      "saveNotes": "Enregistrer la Note",
+      "noNotes": "Ajoutez les préférences stylistiques VIP, contraintes d’accès ou conditions..."
+    }
+  },
+  "validation": {
+    "required": "Ce champ est requis",
+    "invalidEmail": "Veuillez saisir une adresse courriel valide",
+    "minPassword": "Le mot de passe doit contenir au moins 8 caractères",
+    "minPhone": "Veuillez saisir un numéro de téléphone valide",
+    "invalidDates": "La date de fin doit être postérieure ou égale à la date de début"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue. Veuillez réessayer.",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "close": "Fermer",
+    "guests": "convives",
+    "items": "pièces"
+  }
+}

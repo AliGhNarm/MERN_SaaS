@@ -1,0 +1,456 @@
+{
+  "brand": {
+    "name": "Maison Éclat",
+    "tagline": "Luxury Event Architecture & Turnkey Rentals",
+    "subline": "Bespoke Furnishings · White-Glove Logistics · Live Telemetry"
+  },
+  "nav": {
+    "packages": "Collections",
+    "catalog": "Catalog",
+    "tracking": "Live Tracker",
+    "dashboard": "Client Portal",
+    "admin": "Admin CRM",
+    "bookNow": "Book Your Event",
+    "signIn": "Sign In",
+    "signOut": "Sign Out",
+    "cart": "Selection",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode"
+  },
+  "hero": {
+    "eyebrow": "Haute Réception · Est. 2018",
+    "titleLine1": "Curated Spaces for",
+    "titleAccent": "Unforgettable",
+    "titleLine2": "Celebrations",
+    "subtitle": "Architectural sailcloth pavilions, bespoke bouclé lounges, Bohemian crystal chandeliers, and Uber-grade live delivery tracking—booked online in minutes with real-time inventory certainty.",
+    "ctaPrimary": "Design Your Event",
+    "ctaSecondary": "Explore Live Tracker",
+    "quickSearch": {
+      "title": "Check Event Date Availability",
+      "startDate": "Event Start",
+      "endDate": "Event End",
+      "eventType": "Event Type",
+      "guests": "Guests",
+      "checkButton": "Check Availability",
+      "availableBanner": "Live stock verified for your selected dates"
+    },
+    "metrics": {
+      "events": "Curated Events",
+      "onTime": "On-Time Setup",
+      "pieces": "Atelier Pieces",
+      "rating": "Concierge Rating"
+    }
+  },
+  "eventTypes": {
+    "Luxury Wedding": "Luxury Wedding",
+    "Corporate Gala": "Corporate Gala",
+    "Garden Soirée": "Garden Soirée",
+    "Brand Launch": "Brand Launch",
+    "Private Milestone Dinner": "Private Milestone Dinner",
+    "Fashion Cocktail": "Fashion Cocktail",
+    "Estate Reception": "Estate Reception"
+  },
+  "venueTypes": {
+    "INDOOR": "Indoor Venue",
+    "OUTDOOR_GRASS": "Outdoor Grass (Staked Anchoring)",
+    "OUTDOOR_PAVED": "Outdoor Paved (Weighted Ballast)"
+  },
+  "deliveryZones": {
+    "METRO_CORE": "Metro Core (0–20 km)",
+    "GREATER_METRO": "Greater Metro (20–55 km)",
+    "ESTATE_REGIONAL": "Estate & Regional (55–120 km)"
+  },
+  "packages": {
+    "eyebrow": "Turnkey Scenography",
+    "title": "Curated Event Collections",
+    "subtitle": "Pre-styled architectural packages scaled effortlessly to your guest count, backed by real-time warehouse reservation.",
+    "guestsLabel": "Guests",
+    "itemsIncluded": "{{count}} curated pieces included",
+    "startingFrom": "Estimated for {{guests}} guests",
+    "selectPackage": "Select Collection",
+    "addedToBooking": "Selected in Booking",
+    "available": "Available",
+    "limited": "Limited Stock",
+    "viewContents": "Included Architecture"
+  },
+  "catalog": {
+    "eyebrow": "À-La-Carte Atelier",
+    "title": "The Rental Collection",
+    "subtitle": "Reserve individual architectural pieces with live date-aware availability, turnaround cleaning buffers, and transparent daily rates.",
+    "allCategories": "All Collections",
+    "searchPlaceholder": "Search chandeliers, velvet sofas, sailcloth tents...",
+    "perDay": "/ day",
+    "inStock": "{{count}} available",
+    "outOfStock": "Reserved for dates",
+    "addToCart": "Add to Selection",
+    "added": "Added",
+    "deposit": "Deposit",
+    "showingDates": "Live availability for {{start}} – {{end}}",
+    "emptyTitle": "No matching pieces found",
+    "emptySubtitle": "Try clearing your search or choosing another collection."
+  },
+  "trackerPreview": {
+    "eyebrow": "Signature Live Telemetry",
+    "title": "Uber-Style Event Logistics Tracking",
+    "subtitle": "Never wonder when the chandeliers or marquee crew will arrive. Every reservation unlocks a shareable live tracking portal synced directly with our operations dispatch.",
+    "tryDemo": "Open Live Demo (ME-2026-1001)",
+    "lookupPlaceholder": "Enter tracking code (e.g. ME-2026-1001)",
+    "lookupButton": "Track Event",
+    "liveSyncBadge": "Real-Time WebSocket Sync"
+  },
+  "testimonials": {
+    "eyebrow": "Client Acclaim",
+    "title": "Trusted by Planners & Hosts",
+    "items": [
+      {
+        "quote": "Seeing our sailcloth tent crew go from Prepping to Dispatched in real time removed every ounce of wedding-week stress. The chandeliers looked straight out of Vogue.",
+        "author": "Camille Laurent",
+        "role": "Private Estate Wedding · 140 Guests"
+      },
+      {
+        "quote": "Maison Éclat operates with the precision of a luxury aviation house. Their midnight velvet lounges transformed our rooftop launch in under ninety minutes.",
+        "author": "Julian Vance",
+        "role": "Creative Director, Atelier Vance"
+      },
+      {
+        "quote": "Finally a rental house where inventory counts are genuinely live and French/English bilingual invoices are ready instantly for our corporate board.",
+        "author": "Alexandre Beaumont",
+        "role": "Director, Fondation Lumière"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Concierge Guidance",
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "How does date-aware inventory protection prevent double-booking?",
+        "a": "Every booking locks quantities inside an atomic PostgreSQL transaction across your rental dates plus a dedicated cleaning, steaming, and quality-inspection buffer window."
+      },
+      {
+        "q": "What is included in White-Glove Setup & Teardown?",
+        "a": "Our uniformed installation artisans handle full venue placement, chandelier rigging, sailcloth anchoring or ballast weighting, linen steaming, and post-event retrieval."
+      },
+      {
+        "q": "How does the Damage Waiver affect my security deposit?",
+        "a": "Activating the 9% Damage Waiver covers accidental wear, wine spills, and minor glass breakage while reducing your refundable security deposit by 55%."
+      },
+      {
+        "q": "Can my wedding planner or venue manager view the live tracker?",
+        "a": "Yes. Each reservation receives a unique tracking link (e.g. /track/ME-2026-1001) that displays live crew milestones without requiring an account, while keeping sensitive billing private."
+      }
+    ]
+  },
+  "footer": {
+    "description": "Haute event architecture, curated furnishings, and white-glove logistics telemetry for unforgettable weddings, galas, and private soirées.",
+    "explore": "Explore",
+    "concierge": "Concierge",
+    "hours": "Mon – Sun · 07:00 – 22:00",
+    "rights": "All rights reserved."
+  },
+  "cart": {
+    "title": "Your Event Selection",
+    "empty": "Your event selection is empty",
+    "emptyHint": "Add a turnkey collection or individual pieces to build your quote.",
+    "packagesHeading": "Selected Collections",
+    "itemsHeading": "À-La-Carte Pieces",
+    "datesLabel": "Event Dates",
+    "estimatedSubtotal": "Estimated Subtotal",
+    "proceedToBook": "Continue to Booking Wizard",
+    "clearAll": "Clear Selection",
+    "guestsTier": "{{count}} guests scale"
+  },
+  "booking": {
+    "title": "Design & Reserve Your Event",
+    "subtitle": "Zero phone calls. Real-time stock lock, instant transparent pricing, and immediate live tracking.",
+    "steps": {
+      "details": "Event & Dates",
+      "selection": "Collections & Items",
+      "logistics": "Logistics & Protection",
+      "checkout": "Review & Confirm"
+    },
+    "eventDetails": {
+      "heading": "Event Details & Venue Architecture",
+      "startDate": "Rental Start Date",
+      "endDate": "Rental End Date",
+      "eventType": "Celebration Type",
+      "guestCount": "Expected Guest Count",
+      "venueType": "Venue Surface & Anchoring",
+      "venueAddress": "Venue Name & Full Address",
+      "venueAddressPlaceholder": "e.g. Château Saint-Ambroise, 4020 Rue Saint-Ambroise, Montréal",
+      "savedAddresses": "Use a Saved Venue",
+      "outdoorGrassNote": "Includes architectural ground staking (+$120 anchoring allocation).",
+      "outdoorPavedNote": "Includes weighted architectural ballast blocks for paved/rooftop surfaces (+$260)."
+    },
+    "selection": {
+      "heading": "Curate Your Collections & À-La-Carte Pieces",
+      "packagesTab": "Turnkey Collections",
+      "itemsTab": "À-La-Carte Catalog",
+      "liveStockReady": "Showing verified stock for {{days}} day(s)",
+      "shortageWarning": "Inventory shortage detected for your selected dates:",
+      "shortageDetail": "{{name}}: requested {{requested}}, only {{available}} available",
+      "emptyError": "Please select at least one collection or catalog item to continue."
+    },
+    "logistics": {
+      "heading": "White-Glove Logistics & Protection",
+      "deliveryZone": "Delivery Zone",
+      "deliveryWindow": "Preferred Delivery Window",
+      "whiteGloveTitle": "White-Glove Setup & Teardown",
+      "whiteGloveDesc": "Full on-site architectural placement, chandelier rigging, linen steaming, and post-event retrieval.",
+      "damageWaiverTitle": "Peace-of-Mind Damage Waiver (9%)",
+      "damageWaiverDesc": "Covers accidental wine spills, minor glass breakage & reduces your refundable security deposit by 55%.",
+      "notesLabel": "Concierge & Venue Access Notes",
+      "notesPlaceholder": "Freight elevator dimensions, load-in dock hours, estate gate code, floral collaborator..."
+    },
+    "checkout": {
+      "heading": "Client Details & Instant Reservation",
+      "fullName": "Full Name",
+      "email": "Email Address",
+      "phone": "Mobile Phone (For Crew Arrival Alerts)",
+      "paymentHeading": "Secure Card Authorization (Demo Stripe Element)",
+      "cardNumber": "Card Number",
+      "cardExpiry": "Expiry",
+      "cardCvc": "CVC",
+      "cardNotice": "Demo checkout — no real card is charged. Instant database lock & tracking code issued.",
+      "confirmButton": "Confirm & Lock Inventory",
+      "processing": "Locking Inventory..."
+    },
+    "summary": {
+      "title": "Live Itemized Quote",
+      "rentalDays": "{{days}} rental day(s)",
+      "subtotal": "Rental Subtotal",
+      "delivery": "Logistics & Anchoring",
+      "whiteGlove": "White-Glove Setup",
+      "damageWaiver": "Damage Waiver (9%)",
+      "tax": "Estimated Taxes (8.5%)",
+      "deposit": "Refundable Security Deposit",
+      "total": "Total Due Today",
+      "calculating": "Verifying live stock & pricing..."
+    },
+    "confirmation": {
+      "badge": "Inventory Locked & Confirmed",
+      "title": "Your Event Is Reserved",
+      "subtitle": "Your unique live logistics tracker is active and ready to share with your venue or planner.",
+      "trackingCode": "Live Tracking Code",
+      "openTracker": "Open Live Event Tracker",
+      "goToPortal": "View in Client Portal",
+      "copyLink": "Copy Tracker Link",
+      "copied": "Link Copied"
+    },
+    "actions": {
+      "back": "Previous Step",
+      "next": "Continue"
+    }
+  },
+  "statuses": {
+    "CONFIRMED": {
+      "label": "Confirmed",
+      "short": "Inventory Locked",
+      "desc": "Reservation confirmed and pieces allocated in warehouse."
+    },
+    "PREPPING": {
+      "label": "Prepping",
+      "short": "Inspected & Packed",
+      "desc": "Pieces sanitized, steamed, polished, and staged in crates."
+    },
+    "DISPATCHED": {
+      "label": "Dispatched",
+      "short": "Crew En Route",
+      "desc": "White-glove fleet loaded and en route to your venue."
+    },
+    "SETUP_COMPLETE": {
+      "label": "Setup Complete",
+      "short": "Installed & Styled",
+      "desc": "On-site architectural installation and walkthrough verified."
+    },
+    "EVENT_ACTIVE": {
+      "label": "Event Active",
+      "short": "Enjoy Your Event",
+      "desc": "Celebration underway with concierge standby active."
+    },
+    "PICKUP_SCHEDULED": {
+      "label": "Pickup Scheduled",
+      "short": "Retrieval Assigned",
+      "desc": "Teardown and white-glove retrieval crew dispatched."
+    },
+    "COMPLETED": {
+      "label": "Completed",
+      "short": "Returned & Released",
+      "desc": "All items returned cleanly and security deposit released."
+    },
+    "CANCELLED": {
+      "label": "Cancelled",
+      "short": "Cancelled",
+      "desc": "Reservation cancelled and stock returned to inventory."
+    }
+  },
+  "tracker": {
+    "title": "Live Event Logistics Tracker",
+    "liveConnected": "Live Telemetry Active",
+    "reconnecting": "Connecting...",
+    "searchPlaceholder": "Enter tracking code (e.g. ME-2026-1001)",
+    "searchButton": "Track",
+    "notFoundTitle": "Tracking Code Not Found",
+    "notFoundDesc": "Verify your reservation code (format: ME-2026-XXXX) or try our live showcase code.",
+    "tryDemoCode": "Load ME-2026-1001",
+    "crewLead": "Assigned Crew Lead",
+    "deliveryWindow": "Delivery Window",
+    "venue": "Venue Location",
+    "eventDates": "Event Dates",
+    "checklistTitle": "Itemized Manifest",
+    "timelineTitle": "Live Dispatch Log",
+    "shareLink": "Share Tracker",
+    "linkCopied": "Shareable tracker link copied!",
+    "statusUpdatedToast": "Live update: status advanced to {{status}}",
+    "progressLabel": "Milestone {{current}} of {{total}}",
+    "whiteGloveActive": "White-Glove Setup Included"
+  },
+  "auth": {
+    "signInTitle": "Welcome Back",
+    "signInSubtitle": "Access your reservations, downloadable quotes, and concierge preferences.",
+    "registerTitle": "Join Maison Éclat",
+    "registerSubtitle": "Create your private client account for effortless event curation.",
+    "email": "Email Address",
+    "password": "Password",
+    "fullName": "Full Name",
+    "phone": "Phone Number",
+    "signInButton": "Sign In",
+    "registerButton": "Create Account",
+    "switchToRegister": "New to Maison Éclat? Create an account",
+    "switchToLogin": "Already have an account? Sign in",
+    "demoTitle": "Instant Showcase Access",
+    "demoAdmin": "Fill Admin CRM",
+    "demoClient": "Fill Client Portal",
+    "demoHint": "Click either quick-fill button to explore immediately."
+  },
+  "dashboard": {
+    "eyebrow": "Private Client Portal",
+    "welcome": "Welcome, {{name}}",
+    "subtitle": "Manage upcoming celebrations, live crew trackers, itemized bilingual invoices, and saved estates.",
+    "tabs": {
+      "bookings": "My Reservations",
+      "venues": "Saved Venues",
+      "preferences": "Profile & Language"
+    },
+    "newBooking": "Reserve New Event",
+    "noBookings": "You haven’t reserved an event yet.",
+    "openTracker": "Live Tracker",
+    "viewInvoice": "Quote / Invoice",
+    "addVenue": "Save Venue Address",
+    "venueLabel": "Venue Label",
+    "venueAddress": "Full Address",
+    "saveChanges": "Save Preferences",
+    "savedSuccess": "Profile preferences updated",
+    "preferredLanguage": "Preferred Communication Language",
+    "invoice": {
+      "title": "Official Rental Quote & Invoice",
+      "reference": "Reference",
+      "issuedTo": "Prepared For",
+      "eventSummary": "Event Specifications",
+      "itemCol": "Piece / Description",
+      "qtyCol": "Qty",
+      "unitCol": "Rate",
+      "totalCol": "Line Total",
+      "printButton": "Print / Save PDF",
+      "close": "Close"
+    }
+  },
+  "admin": {
+    "eyebrow": "Operations Command Center",
+    "title": "Maison Éclat CRM & Dispatch",
+    "liveFeed": "Live Socket Feed Connected",
+    "tabs": {
+      "operations": "Kanban & Dispatch",
+      "inventory": "Inventory & Packages",
+      "analytics": "Financial Analytics",
+      "clients": "Client CRM"
+    },
+    "kanban": {
+      "boardView": "Kanban Board",
+      "tableView": "Table View",
+      "searchPlaceholder": "Search code, client, venue...",
+      "dragHint": "Drag any reservation card across stages to persist in PostgreSQL & broadcast live to the client tracker.",
+      "crewLabel": "Crew",
+      "moveStage": "Move to stage",
+      "openTracker": "View Live Tracker",
+      "updateModalTitle": "Update Dispatch & Live Note",
+      "assignedCrew": "Assigned Crew Lead / Fleet",
+      "noteEn": "Live Client Note (English)",
+      "noteFr": "Live Client Note (French)",
+      "saveTransition": "Publish Live Update"
+    },
+    "inventory": {
+      "itemsTab": "Catalog Inventory",
+      "packagesTab": "Turnkey Packages",
+      "addItem": "Add Rental Piece",
+      "editItem": "Edit Piece",
+      "addPackage": "Create Package",
+      "editPackage": "Edit Package",
+      "sku": "SKU",
+      "category": "Category",
+      "nameEn": "Name (English)",
+      "nameFr": "Name (French)",
+      "descEn": "Description (English)",
+      "descFr": "Description (French)",
+      "taglineEn": "Tagline (English)",
+      "taglineFr": "Tagline (French)",
+      "dailyRate": "Daily Rate ($)",
+      "deposit": "Deposit ($)",
+      "replacement": "Replacement Value ($)",
+      "stock": "Total Stock",
+      "maintenance": "In Maintenance",
+      "imageUrl": "Image URL",
+      "hoverImageUrl": "Hover Crossfade Image URL",
+      "basePrice": "Base Package Price ($)",
+      "recommendedGuests": "Recommended Guests",
+      "includedItems": "Included Inventory Items",
+      "addLine": "Add Piece",
+      "save": "Save Changes",
+      "archive": "Archive",
+      "statusActive": "Active",
+      "statusArchived": "Archived"
+    },
+    "analytics": {
+      "totalRevenue": "Total Rental Revenue",
+      "depositHoldings": "Active Deposit Holdings",
+      "activeEvents": "Active Events in Pipeline",
+      "utilization": "Avg Inventory Utilization",
+      "avgOrder": "Average Order Value",
+      "totalClients": "Registered VIP Clients",
+      "revenueTrend": "Monthly Revenue & Bookings Trend",
+      "topPackages": "Top-Performing Turnkey Collections",
+      "categoryUtil": "Inventory Utilization by Category",
+      "peakCategories": "Event Mix by Category",
+      "revenueLabel": "Revenue ($)",
+      "bookingsLabel": "Bookings",
+      "utilizationLabel": "Utilization (%)"
+    },
+    "crm": {
+      "title": "Private Client Directory",
+      "bookingsCount": "{{count}} event(s)",
+      "ltv": "Lifetime Value",
+      "lastEvent": "Latest Event",
+      "notes": "Concierge CRM Notes",
+      "saveNotes": "Save Note",
+      "noNotes": "Add VIP styling preferences, venue notes, or billing terms..."
+    }
+  },
+  "validation": {
+    "required": "This field is required",
+    "invalidEmail": "Please enter a valid email address",
+    "minPassword": "Password must be at least 8 characters",
+    "minPhone": "Please enter a valid phone number",
+    "invalidDates": "End date must be on or after start date"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong. Please try again.",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "guests": "guests",
+    "items": "items"
+  }
+}

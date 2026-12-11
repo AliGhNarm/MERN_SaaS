@@ -1,0 +1,199 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  CLIENT
+  STAFF
+  ADMIN
+}
+
+enum VenueType {
+  INDOOR
+  OUTDOOR_GRASS
+  OUTDOOR_PAVED
+}
+
+enum DeliveryZone {
+  METRO_CORE
+  GREATER_METRO
+  ESTATE_REGIONAL
+}
+
+enum BookingStatus {
+  CONFIRMED
+  PREPPING
+  DISPATCHED
+  SETUP_COMPLETE
+  EVENT_ACTIVE
+  PICKUP_SCHEDULED
+  COMPLETED
+  CANCELLED
+}
+
+model User {
+  id             String    @id @default(cuid())
+  email          String    @unique
+  passwordHash   String
+  fullName       String
+  phone          String?
+  role           UserRole  @default(CLIENT)
+  preferredLang  String    @default("en")
+  savedAddresses Json      @default("[]")
+  notes          String?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+  bookings       Booking[]
+
+  @@index([role])
+  @@index([email])
+}
+
+model Category {
+  id            String          @id @default(cuid())
+  slug          String          @unique
+  nameEn        String
+  nameFr        String
+  descriptionEn String?
+  descriptionFr String?
+  icon          String
+  sortOrder     Int             @default(0)
+  items         InventoryItem[]
+
+  @@index([sortOrder])
+}
+
+model InventoryItem {
+  id                  String        @id @default(cuid())
+  sku                 String        @unique
+  categoryId          String
+  category            Category      @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  nameEn              String
+  nameFr              String
+  descriptionEn       String
+  descriptionFr       String
+  pricePerDay         Float
+  securityDeposit     Float
+  replacementValue    Float         @default(0)
+  totalQuantity       Int
+  maintenanceQuantity Int           @default(0)
+  imageUrl            String
+  specsJson           Json          @default("{}")
+  isActive            Boolean       @default(true)
+  createdAt           DateTime      @default(now())
+  updatedAt           DateTime      @updatedAt
+  packageItems        PackageItem[]
+  bookingItems        BookingItem[]
+
+  @@index([categoryId])
+  @@index([isActive])
+}
+
+model EventPackage {
+  id                String        @id @default(cuid())
+  slug              String        @unique
+  nameEn            String
+  nameFr            String
+  taglineEn         String
+  taglineFr         String
+  descriptionEn     String
+  descriptionFr     String
+  basePrice         Float
+  recommendedGuests Int
+  imageUrl          String
+  hoverImageUrl     String?
+  isActive          Boolean       @default(true)
+  createdAt         DateTime      @default(now())
+  updatedAt         DateTime      @updatedAt
+  items             PackageItem[]
+  bookingItems      BookingItem[]
+
+  @@index([isActive])
+}
+
+model PackageItem {
+  id              String        @id @default(cuid())
+  packageId       String
+  package         EventPackage  @relation(fields: [packageId], references: [id], onDelete: Cascade)
+  inventoryItemId String
+  inventoryItem   InventoryItem @relation(fields: [inventoryItemId], references: [id], onDelete: Cascade)
+  quantity        Int
+
+  @@unique([packageId, inventoryItemId])
+  @@index([packageId])
+  @@index([inventoryItemId])
+}
+
+model Booking {
+  id              String          @id @default(cuid())
+  trackingCode    String          @unique
+  userId          String?
+  user            User?           @relation(fields: [userId], references: [id], onDelete: SetNull)
+  guestEmail      String
+  guestName       String
+  guestPhone      String
+  eventType       String
+  guestCount      Int
+  venueType       VenueType       @default(INDOOR)
+  venueAddress    String
+  deliveryZone    DeliveryZone    @default(METRO_CORE)
+  startDate       DateTime
+  endDate         DateTime
+  deliveryWindow  String
+  whiteGloveSetup Boolean         @default(true)
+  damageWaiver    Boolean         @default(true)
+  subtotal        Float
+  deliveryFee     Float
+  setupFee        Float
+  damageWaiverFee Float           @default(0)
+  depositAmount   Float
+  taxAmount       Float
+  totalAmount     Float
+  status          BookingStatus   @default(CONFIRMED)
+  assignedCrew    String?
+  notes           String?
+  createdAt       DateTime        @default(now())
+  updatedAt       DateTime        @updatedAt
+  items           BookingItem[]
+  trackingEvents  TrackingEvent[]
+
+  @@index([trackingCode])
+  @@index([status])
+  @@index([startDate, endDate])
+  @@index([userId])
+  @@index([guestEmail])
+}
+
+model BookingItem {
+  id              String        @id @default(cuid())
+  bookingId       String
+  booking         Booking       @relation(fields: [bookingId], references: [id], onDelete: Cascade)
+  inventoryItemId String
+  inventoryItem   InventoryItem @relation(fields: [inventoryItemId], references: [id], onDelete: Restrict)
+  packageId       String?
+  package         EventPackage? @relation(fields: [packageId], references: [id], onDelete: SetNull)
+  quantity        Int
+  unitPrice       Float
+
+  @@index([bookingId])
+  @@index([inventoryItemId])
+  @@index([packageId])
+}
+
+model TrackingEvent {
+  id        String        @id @default(cuid())
+  bookingId String
+  booking   Booking       @relation(fields: [bookingId], references: [id], onDelete: Cascade)
+  status    BookingStatus
+  noteEn    String
+  noteFr    String
+  createdBy String
+  createdAt DateTime      @default(now())
+
+  @@index([bookingId, createdAt])
+}

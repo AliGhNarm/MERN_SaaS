@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Light Mode — Warm Alabaster & Soft Ivory */
+  --bg-surface: #FAF8F5;
+  --bg-elevated: #F3EFEA;
+  --bg-glass: rgba(255, 255, 255, 0.72);
+  --bg-glass-strong: rgba(255, 255, 255, 0.88);
+  --border-glass: rgba(18, 18, 21, 0.08);
+  --border-glass-hover: rgba(197, 160, 89, 0.45);
+  --text-primary: #141311;
+  --text-muted: #5C574F;
+  --text-subtle: #8C857A;
+  --glow-gold: rgba(212, 175, 55, 0.16);
+  --glow-rose: rgba(230, 198, 190, 0.25);
+}
+
+.dark {
+  /* Dark Mode — Deep Obsidian & Warm Charcoal */
+  --bg-surface: #09090B;
+  --bg-elevated: #121215;
+  --bg-glass: rgba(255, 255, 255, 0.045);
+  --bg-glass-strong: rgba(18, 18, 21, 0.86);
+  --border-glass: rgba(255, 255, 255, 0.10);
+  --border-glass-hover: rgba(212, 175, 55, 0.45);
+  --text-primary: #F8F6F2;
+  --text-muted: #A9A49C;
+  --text-subtle: #6E6A63;
+  --glow-gold: rgba(212, 175, 55, 0.14);
+  --glow-rose: rgba(230, 198, 190, 0.10);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    min-height: 100vh;
+    background-image:
+      radial-gradient(ellipse 65% 45% at 15% 0%, var(--glow-gold), transparent 65%),
+      radial-gradient(ellipse 55% 40% at 85% 15%, var(--glow-rose), transparent 65%);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    letter-spacing: -0.015em;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    background: var(--bg-glass);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+    border: 1px solid var(--border-glass);
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+  }
+
+  .dark .glass-panel {
+    box-shadow: 0 16px 42px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  }
+
+  .glass-panel-hover:hover {
+    border-color: var(--border-glass-hover);
+    box-shadow: 0 20px 48px rgba(212, 175, 55, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  }
+
+  .glass-strong {
+    background: var(--bg-glass-strong);
+    backdrop-filter: blur(28px);
+    -webkit-backdrop-filter: blur(28px);
+    border: 1px solid var(--border-glass);
+  }
+
+  .gold-text {
+    background: linear-gradient(135deg, #F0D68A 0%, #D4AF37 50%, #B78A36 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .luxury-input {
+    @apply w-full rounded-xl px-4 py-3 text-sm outline-none transition-all duration-200;
+    background: var(--bg-glass);
+    border: 1px solid var(--border-glass);
+    color: var(--text-primary);
+  }
+
+  .luxury-input:focus {
+    border-color: #D4AF37;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.16);
+  }
+
+  .luxury-input::placeholder {
+    color: var(--text-subtle);
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(197, 160, 89, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(197, 160, 89, 0.55);
+}
+
+/* Print styles for downloadable/printable bilingual quote & invoice */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+}

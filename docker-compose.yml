@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: maison_eclat_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: maison_eclat
+      POSTGRES_PASSWORD: eclat_luxury_password
+      POSTGRES_DB: maison_eclat
+    ports:
+      - "5433:5432"
+    volumes:
+      - maison_eclat_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U maison_eclat -d maison_eclat"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  maison_eclat_pgdata:
